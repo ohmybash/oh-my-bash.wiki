@@ -1,7 +1,8 @@
 Welcome to the oh-my-bash wiki!
 
-- Take a look at our [[Themes]] and [[Plugins]] (here's a brief overview: [[Plugins Overview]]).
-- You can find more at [[External themes]] and [[External plugins]].
+_Note: This is an outline, all sections whose link appear in red are not written yet._
+- Take a look at our [[Themes]] and [[Plugins]].
+- You can create your own and add them at [[External themes]] and [[External plugins]].
 - Learn about [[Customization]].
 - Having problems? Check out the [[Troubleshooting]] page for directions.
 - Read our user [[Testimonials]].
