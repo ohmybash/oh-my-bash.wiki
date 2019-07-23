@@ -7,4 +7,4 @@ The themes are all located inside the themes folder [here](https://github.com/oh
 The easiest way, since this is an unashamedly copy of Oh-My-Zsh is to check the previews they have [here](https://github.com/robbyrussell/oh-my-zsh/wiki/themes). Those who match name look the same. 
 
 ### Powerline
-https://i.imgur.com/bCdlPWu.png
+![](https://i.imgur.com/bCdlPWu.png)
