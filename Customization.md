@@ -1,5 +1,3 @@
-# Customization
-
 ## Removing long username prompts
 For example, if you don't want to include your context info (username@hostname) in the prompt string, you can comment out the `prompt_context` section in your theme file.
 
