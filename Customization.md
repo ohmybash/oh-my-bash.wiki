@@ -5,7 +5,7 @@ For example, if you don't want to include your context info (username@hostname) 
 
 The theme file will be located in `~/.oh-my-bash/themes/<theme-name>/<theme-name>.theme.sh`
 
-For example, for the `agnoster` theme, the theme file is `~/.oh-my-bash/themes/agnoster/agnoster.theme.sh` and we can remove the context info from the prompt like below:
+For example, for the `agnoster` theme, the theme file is `~/.oh-my-bash/themes/agnoster/agnoster.theme.sh` and we can remove the context info from the [build_prompt](https://github.com/ohmybash/oh-my-bash/blob/429ffc1cbcd1a14f7ec0241a2e898d339eb634b6/themes/agnoster/agnoster.theme.sh#L398) function  like below:
 
 ```sh
 ## Main prompt
