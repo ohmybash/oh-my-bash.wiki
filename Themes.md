@@ -250,4 +250,4 @@ The themes are all located inside the themes folder [here](https://github.com/oh
 
 _*Credit:*_
 
-All credits go to [Isarael-Laguan](https://github.com/Israel-Laguan). Thank you so much for your hard work with the screenshots here :)
+All credits go to [Israel-Laguan](https://github.com/Israel-Laguan). Thank you so much for your hard work with the screenshots here :)
