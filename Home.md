@@ -17,7 +17,5 @@ _Note: This is an outline, all sections whose link appear in red are not written
 - [[Articles]] Have you written a blog post/article that mentions Oh My Bash?
 
 
-##
--Russian article about oh my bash (Русскоязычная статья посвящённая oh my bash)
-https://dantealighierin.github.io/ohmybash.html
+
 
