@@ -208,6 +208,10 @@ The themes are all located inside the themes folder [here](https://github.com/oh
 
 [![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/roderik/roderik-dark.png)](roderik/roderik-dark.png)
 
+## `rr`
+
+[![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/rr/rr-dark.png)](rr/rr-dark.png)
+
 ## `sexy`
 
 [![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/sexy/sexy-dark.png)](sexy/sexy-dark.png)
