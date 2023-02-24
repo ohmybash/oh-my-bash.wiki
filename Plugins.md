@@ -7,4 +7,6 @@ Once you spot a plugin (or several) that you'd like to use with Oh My Bash, you'
 
 For example, this line might begin to look like this:
 
-`plugins=(git bundler osx rake ruby)`
+```bash
+plugins=(git bashmarks progress)
+```
