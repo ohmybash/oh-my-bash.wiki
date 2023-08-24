@@ -131,6 +131,10 @@ The themes are all located inside the themes folder [here](https://github.com/oh
 
 [![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/minimal/minimal-dark.png)](minimal/minimal-dark.png)
 
+## `minimal-gh`
+
+[![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/minimal-gh/minimal-gh-dark.png)](minimal-gh/minimal-gh-dark.png)
+
 ## `modern`
 
 [![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/modern/modern-dark.png)](modern/modern-dark.png)
