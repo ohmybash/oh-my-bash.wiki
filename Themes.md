@@ -83,6 +83,10 @@ The themes are all located inside the themes folder [here](https://github.com/oh
 
 ![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/duru/duru-dark.png)
 
+## `edsonarios`
+
+![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/edsonarios/edsonarios-dark.png)
+
 ## `emperor`
 
 ![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/emperor/emperor-dark.png)
