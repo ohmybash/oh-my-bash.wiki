@@ -172,6 +172,10 @@ The themes are all located inside the themes folder [here](https://github.com/oh
 
 ![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/powerline/powerline-dark.png)
 
+## `powerline-icon`
+
+![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/powerline-icon/powerline-icon-dark.png)
+
 ## `powerline-light`
 
 ![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/powerline-light/powerline-light.png)
