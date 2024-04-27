@@ -272,6 +272,10 @@ The themes are all located inside the themes folder [here](https://github.com/oh
 
 ![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/zork/zork-dark.png)
 
+## `lambda`
+
+![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/lambda/lambda-dark.png)
+
 _*Credit:*_
 
 All credits go to [Israel-Laguan](https://github.com/Israel-Laguan). Thank you so much for your hard work with the screenshots here :)
