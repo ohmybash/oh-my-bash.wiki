@@ -119,6 +119,10 @@ The themes are all located inside the themes folder [here](https://github.com/oh
 
 ![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/kitsune/kitsune-dark.png)
 
+## `lambda`
+
+![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/lambda/lambda-dark.png)
+
 ## `luan`
 
 ![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/luan/luan-dark.png)
@@ -271,10 +275,6 @@ The themes are all located inside the themes folder [here](https://github.com/oh
 ## `zork`
 
 ![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/zork/zork-dark.png)
-
-## `lambda`
-
-![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/lambda/lambda-dark.png)
 
 _*Credit:*_
 
