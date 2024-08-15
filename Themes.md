@@ -2,6 +2,8 @@
 
 The themes are all located inside the themes folder [here](https://github.com/ohmybash/oh-my-bash/tree/master/themes)
 
+<!-- OMB_WIKI_THEMES_START_MARKER -->
+
 ## `90210`
 
 ![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/90210/90210-dark.png)
@@ -275,6 +277,8 @@ The themes are all located inside the themes folder [here](https://github.com/oh
 ## `zork`
 
 ![](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/zork/zork-dark.png)
+
+<!-- OMB_WIKI_THEMES_END_MARKER -->
 
 _*Credit:*_
 
