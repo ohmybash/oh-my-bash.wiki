@@ -60,6 +60,10 @@ The themes are all located inside the themes folder [here](https://github.com/oh
 
 ![cooperkid](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/cooperkid/cooperkid-dark.png)
 
+## `copied-duru`
+
+![copied-duru](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/copied-duru/copied-duru-dark.png)
+
 ## `cupcake`
 
 ![cupcake](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/cupcake/cupcake-dark.png)
@@ -67,6 +71,10 @@ The themes are all located inside the themes folder [here](https://github.com/oh
 ## `demula`
 
 ![demula](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/demula/demula-dark.png)
+
+## `developer`
+
+![developer](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/developer/developer_theme_2024_02_09.png)
 
 ## `dos`
 
@@ -176,6 +184,18 @@ WARNING: theme contains no example images.
 
 ![n0qorg](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/n0qorg/n0qorg-dark.png)
 
+## `nekolight`
+
+![nekolight](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/nekolight/nekolight-dark.jpg)
+
+## `nekonight`
+
+![nekonight](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/nekonight/nekonight-dark.jpg)
+
+## `nekonight_moon`
+
+![nekonight_moon](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/nekonight_moon/nekonight_moon-dark.jpg)
+
 ## `nwinkler`
 
 ![nwinkler](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/nwinkler/nwinkler-dark.png)
@@ -216,6 +236,10 @@ WARNING: theme contains no example images.
 ## `powerline-plain`
 
 ![powerline-plain](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/powerline-plain/powerline-plain-dark.png)
+
+## `powerline-wizard`
+
+![powerline-wizard](https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/themes/powerline-wizard/powerline-wizard-dark.png)
 
 ## `primer`
 
