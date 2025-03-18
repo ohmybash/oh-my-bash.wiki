@@ -1,0 +1,26 @@
+```shell
+
+# enable color support of ls and also add handy aliases
+#alias ls='ls --color=auto'
+alias dir='dir --color=auto'
+alias vdir='vdir --color=auto'
+alias ls='ls --color=auto -h'
+
+alias grep='grep --color=auto'
+alias fgrep='fgrep --color=auto'
+alias egrep='egrep --color=auto'
+
+
+# colored GCC warnings and errors
+#export GCC_COLORS='error=01;31:warning=01;35:note=01;36:caret=01;32:locus=01:quote=01'
+
+# some more ls aliases
+# alias cls='clear;ls --color=auto'
+alias ll='ls -alF --color=auto'
+alias la='ls -A --color=auto'
+alias l='ls -CF --color=auto'
+alias lf='ls -CFh --color=auto'
+alias lspf='ls -CFSp --color=auto'
+alias lsh='ls -CFsh --color=auto'
+alias cls='clear'
+```
