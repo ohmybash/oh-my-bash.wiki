@@ -15,8 +15,8 @@ This page exists to inform users about the completion options available with Oh 
 - **defaults**
 - **dirs**
 - **django**
-- **docker.sh**
-- **docker.sh**
+- **docker-compose**
+- **docker-machine**
 - **docker**
 - **drush**
 - **fabric**
